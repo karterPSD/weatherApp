@@ -1,0 +1,3151 @@
+[ {
+  "cityQuery" : "Cislago",
+  "location" : {
+    "city" : "Cislago",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 45.65928,
+      "longitude" : 8.97272
+    }
+  },
+  "temperature" : {
+    "celsius" : 9.0,
+    "fahrenheit" : 48.2
+  },
+  "details" : null,
+  "weeklyForecast" : null,
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-02T23:15:48.43844Z"
+}, {
+  "cityQuery" : "Cislago",
+  "location" : {
+    "city" : "Cislago",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 45.65928,
+      "longitude" : 8.97272
+    }
+  },
+  "temperature" : {
+    "celsius" : 9.0,
+    "fahrenheit" : 48.2
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 5.6,
+    "relativeHumidity" : 47.0,
+    "windSpeedKmh" : 7.2,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : null,
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-02T23:27:51.32152Z"
+}, {
+  "cityQuery" : "Seoul",
+  "location" : {
+    "city" : "Seoul",
+    "country" : "South Korea",
+    "coordinates" : {
+      "latitude" : 37.566,
+      "longitude" : 126.9784
+    }
+  },
+  "temperature" : {
+    "celsius" : 6.0,
+    "fahrenheit" : 42.8
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 4.3,
+    "relativeHumidity" : 95.0,
+    "windSpeedKmh" : 3.7,
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  },
+  "weeklyForecast" : null,
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-02T23:28:21.618511Z"
+}, {
+  "cityQuery" : "tokyo",
+  "location" : {
+    "city" : "Tokyo",
+    "country" : "Japan",
+    "coordinates" : {
+      "latitude" : 35.6895,
+      "longitude" : 139.69171
+    }
+  },
+  "temperature" : {
+    "celsius" : 10.7,
+    "fahrenheit" : 51.26
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 8.4,
+    "relativeHumidity" : 52.0,
+    "windSpeedKmh" : 2.3,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : null,
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-02T23:28:47.896123Z"
+}, {
+  "cityQuery" : "Seinäjoki",
+  "location" : {
+    "city" : "Seinäjoki",
+    "country" : "Finland",
+    "coordinates" : {
+      "latitude" : 62.79446,
+      "longitude" : 22.82822
+    }
+  },
+  "temperature" : {
+    "celsius" : 0.2,
+    "fahrenheit" : 32.36
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : -2.5,
+    "relativeHumidity" : 92.0,
+    "windSpeedKmh" : 3.6,
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  },
+  "weeklyForecast" : null,
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-02T23:29:13.094058Z"
+}, {
+  "cityQuery" : "Cislago",
+  "location" : {
+    "city" : "Cislago",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 45.65928,
+      "longitude" : 8.97272
+    }
+  },
+  "temperature" : {
+    "celsius" : 8.9,
+    "fahrenheit" : 48.02
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 5.4,
+    "relativeHumidity" : 47.0,
+    "windSpeedKmh" : 7.2,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : null,
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-02T23:32:24.332059Z"
+}, {
+  "cityQuery" : "Cislago",
+  "location" : {
+    "city" : "Cislago",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 45.65928,
+      "longitude" : 8.97272
+    }
+  },
+  "temperature" : {
+    "celsius" : 8.9,
+    "fahrenheit" : 48.02
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 5.4,
+    "relativeHumidity" : 47.0,
+    "windSpeedKmh" : 7.2,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : null,
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-02T23:36:44.863928Z"
+}, {
+  "cityQuery" : "Cislago",
+  "location" : {
+    "city" : "Cislago",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 45.65928,
+      "longitude" : 8.97272
+    }
+  },
+  "temperature" : {
+    "celsius" : 8.9,
+    "fahrenheit" : 48.02
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 5.4,
+    "relativeHumidity" : 47.0,
+    "windSpeedKmh" : 7.2,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : null,
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-02T23:39:58.264124Z"
+}, {
+  "cityQuery" : "Tokyo",
+  "location" : {
+    "city" : "Tokyo",
+    "country" : "Japan",
+    "coordinates" : {
+      "latitude" : 35.6895,
+      "longitude" : 139.69171
+    }
+  },
+  "temperature" : {
+    "celsius" : 11.5,
+    "fahrenheit" : 52.7
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 9.3,
+    "relativeHumidity" : 50.0,
+    "windSpeedKmh" : 2.1,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : null,
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-02T23:40:15.179275Z"
+}, {
+  "cityQuery" : "Cislago",
+  "location" : {
+    "city" : "Cislago",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 45.65928,
+      "longitude" : 8.97272
+    }
+  },
+  "temperature" : {
+    "celsius" : 8.9,
+    "fahrenheit" : 48.02
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 5.4,
+    "relativeHumidity" : 47.0,
+    "windSpeedKmh" : 7.2,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : null,
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-02T23:42:39.860582Z"
+}, {
+  "cityQuery" : "Tokyo",
+  "location" : {
+    "city" : "Tokyo",
+    "country" : "Japan",
+    "coordinates" : {
+      "latitude" : 35.6895,
+      "longitude" : 139.69171
+    }
+  },
+  "temperature" : {
+    "celsius" : 11.5,
+    "fahrenheit" : 52.7
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 9.3,
+    "relativeHumidity" : 50.0,
+    "windSpeedKmh" : 2.1,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : null,
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-02T23:43:00.697881Z"
+}, {
+  "cityQuery" : "New York",
+  "location" : {
+    "city" : "New York",
+    "country" : "United States",
+    "coordinates" : {
+      "latitude" : 40.71427,
+      "longitude" : -74.00597
+    }
+  },
+  "temperature" : {
+    "celsius" : 6.3,
+    "fahrenheit" : 43.34
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 3.0,
+    "relativeHumidity" : 86.0,
+    "windSpeedKmh" : 12.6,
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  },
+  "weeklyForecast" : null,
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-02T23:43:13.765023Z"
+}, {
+  "cityQuery" : "Seregno",
+  "location" : {
+    "city" : "Seregno",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 45.65002,
+      "longitude" : 9.20548
+    }
+  },
+  "temperature" : {
+    "celsius" : 9.8,
+    "fahrenheit" : 49.64
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 7.4,
+    "relativeHumidity" : 58.0,
+    "windSpeedKmh" : 4.7,
+    "weatherCode" : 1,
+    "weatherDescription" : "Mainly clear"
+  },
+  "weeklyForecast" : null,
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-02T23:43:32.34451Z"
+}, {
+  "cityQuery" : "Asgard",
+  "location" : {
+    "city" : "Åsgard",
+    "country" : "Norway",
+    "coordinates" : {
+      "latitude" : 63.35,
+      "longitude" : 8.85
+    }
+  },
+  "temperature" : {
+    "celsius" : 7.1,
+    "fahrenheit" : 44.78
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 2.2,
+    "relativeHumidity" : 74.0,
+    "windSpeedKmh" : 22.3,
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  },
+  "weeklyForecast" : null,
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T15:42:31.184831Z"
+}, {
+  "cityQuery" : "Roma",
+  "location" : {
+    "city" : "Roma",
+    "country" : "Romania",
+    "coordinates" : {
+      "latitude" : 47.83333,
+      "longitude" : 26.6
+    }
+  },
+  "temperature" : {
+    "celsius" : 11.1,
+    "fahrenheit" : 51.98
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 7.5,
+    "relativeHumidity" : 56.0,
+    "windSpeedKmh" : 13.6,
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 6.6,
+      "maxCelsius" : 21.1,
+      "minFahrenheit" : 43.879999999999995,
+      "maxFahrenheit" : 69.98
+    },
+    "weatherCode" : 61,
+    "weatherDescription" : "Slight rain"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 4.8,
+      "maxCelsius" : 12.8,
+      "minFahrenheit" : 40.64,
+      "maxFahrenheit" : 55.04
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 4.1,
+      "maxCelsius" : 9.8,
+      "minFahrenheit" : 39.38,
+      "maxFahrenheit" : 49.64
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 1.2,
+      "maxCelsius" : 8.6,
+      "minFahrenheit" : 34.16,
+      "maxFahrenheit" : 47.48
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : -0.2,
+      "maxCelsius" : 7.5,
+      "minFahrenheit" : 31.64,
+      "maxFahrenheit" : 45.5
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 0.7,
+      "maxCelsius" : 10.2,
+      "minFahrenheit" : 33.26,
+      "maxFahrenheit" : 50.36
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 2.4,
+      "maxCelsius" : 15.6,
+      "minFahrenheit" : 36.32,
+      "maxFahrenheit" : 60.08
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T16:30:18.505526Z"
+}, {
+  "cityQuery" : "Roma",
+  "location" : {
+    "city" : "Roma",
+    "country" : "Romania",
+    "coordinates" : {
+      "latitude" : 47.83333,
+      "longitude" : 26.6
+    }
+  },
+  "temperature" : {
+    "celsius" : 11.1,
+    "fahrenheit" : 51.98
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 7.5,
+    "relativeHumidity" : 56.0,
+    "windSpeedKmh" : 13.6,
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 6.6,
+      "maxCelsius" : 21.1,
+      "minFahrenheit" : 43.879999999999995,
+      "maxFahrenheit" : 69.98
+    },
+    "weatherCode" : 61,
+    "weatherDescription" : "Slight rain"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 4.8,
+      "maxCelsius" : 12.8,
+      "minFahrenheit" : 40.64,
+      "maxFahrenheit" : 55.04
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 4.1,
+      "maxCelsius" : 9.8,
+      "minFahrenheit" : 39.38,
+      "maxFahrenheit" : 49.64
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 1.2,
+      "maxCelsius" : 8.6,
+      "minFahrenheit" : 34.16,
+      "maxFahrenheit" : 47.48
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : -0.2,
+      "maxCelsius" : 7.5,
+      "minFahrenheit" : 31.64,
+      "maxFahrenheit" : 45.5
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 0.7,
+      "maxCelsius" : 10.2,
+      "minFahrenheit" : 33.26,
+      "maxFahrenheit" : 50.36
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 2.4,
+      "maxCelsius" : 15.6,
+      "minFahrenheit" : 36.32,
+      "maxFahrenheit" : 60.08
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T16:30:22.541167Z"
+}, {
+  "cityQuery" : "Rome",
+  "location" : {
+    "city" : "Rome",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 41.89193,
+      "longitude" : 12.51133
+    }
+  },
+  "temperature" : {
+    "celsius" : 19.3,
+    "fahrenheit" : 66.74000000000001
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 17.5,
+    "relativeHumidity" : 50.0,
+    "windSpeedKmh" : 9.7,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 7.4,
+      "maxCelsius" : 23.1,
+      "minFahrenheit" : 45.32,
+      "maxFahrenheit" : 73.58
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 8.3,
+      "maxCelsius" : 21.9,
+      "minFahrenheit" : 46.94,
+      "maxFahrenheit" : 71.42
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 8.4,
+      "maxCelsius" : 23.6,
+      "minFahrenheit" : 47.120000000000005,
+      "maxFahrenheit" : 74.48
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 8.3,
+      "maxCelsius" : 23.3,
+      "minFahrenheit" : 46.94,
+      "maxFahrenheit" : 73.94
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 8.6,
+      "maxCelsius" : 21.5,
+      "minFahrenheit" : 47.48,
+      "maxFahrenheit" : 70.7
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 9.3,
+      "maxCelsius" : 21.0,
+      "minFahrenheit" : 48.74,
+      "maxFahrenheit" : 69.8
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 9.5,
+      "maxCelsius" : 21.6,
+      "minFahrenheit" : 49.1,
+      "maxFahrenheit" : 70.88
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T16:42:27.975442Z"
+}, {
+  "cityQuery" : "Cislago",
+  "location" : {
+    "city" : "Cislago",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 45.65928,
+      "longitude" : 8.97272
+    }
+  },
+  "temperature" : {
+    "celsius" : 23.8,
+    "fahrenheit" : 74.84
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 21.8,
+    "relativeHumidity" : 36.0,
+    "windSpeedKmh" : 9.2,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 9.0,
+      "maxCelsius" : 24.5,
+      "minFahrenheit" : 48.2,
+      "maxFahrenheit" : 76.1
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 10.9,
+      "maxCelsius" : 24.1,
+      "minFahrenheit" : 51.620000000000005,
+      "maxFahrenheit" : 75.38
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 9.9,
+      "maxCelsius" : 23.8,
+      "minFahrenheit" : 49.82,
+      "maxFahrenheit" : 74.84
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 11.2,
+      "maxCelsius" : 21.4,
+      "minFahrenheit" : 52.16,
+      "maxFahrenheit" : 70.52
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 9.7,
+      "maxCelsius" : 25.0,
+      "minFahrenheit" : 49.46,
+      "maxFahrenheit" : 77.0
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 12.1,
+      "maxCelsius" : 18.3,
+      "minFahrenheit" : 53.78,
+      "maxFahrenheit" : 64.94
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 8.9,
+      "maxCelsius" : 13.2,
+      "minFahrenheit" : 48.02,
+      "maxFahrenheit" : 55.76
+    },
+    "weatherCode" : 61,
+    "weatherDescription" : "Slight rain"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T16:42:40.543185Z"
+}, {
+  "cityQuery" : "Jeju",
+  "location" : {
+    "city" : "Jeju",
+    "country" : "Ethiopia",
+    "coordinates" : {
+      "latitude" : 8.41667,
+      "longitude" : 39.63333
+    }
+  },
+  "temperature" : {
+    "celsius" : 23.7,
+    "fahrenheit" : 74.66
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 22.6,
+    "relativeHumidity" : 52.0,
+    "windSpeedKmh" : 14.8,
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 18.6,
+      "maxCelsius" : 27.6,
+      "minFahrenheit" : 65.48,
+      "maxFahrenheit" : 81.68
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 18.0,
+      "maxCelsius" : 26.6,
+      "minFahrenheit" : 64.4,
+      "maxFahrenheit" : 79.88
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 17.3,
+      "maxCelsius" : 27.4,
+      "minFahrenheit" : 63.14,
+      "maxFahrenheit" : 81.32
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 17.8,
+      "maxCelsius" : 25.2,
+      "minFahrenheit" : 64.04,
+      "maxFahrenheit" : 77.36
+    },
+    "weatherCode" : 95,
+    "weatherDescription" : "Thunderstorm"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 17.3,
+      "maxCelsius" : 26.4,
+      "minFahrenheit" : 63.14,
+      "maxFahrenheit" : 79.52
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 17.3,
+      "maxCelsius" : 26.8,
+      "minFahrenheit" : 63.14,
+      "maxFahrenheit" : 80.24000000000001
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 17.2,
+      "maxCelsius" : 26.9,
+      "minFahrenheit" : 62.959999999999994,
+      "maxFahrenheit" : 80.42
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T16:42:49.686591Z"
+}, {
+  "cityQuery" : "Rome",
+  "location" : {
+    "city" : "Rome",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 41.89193,
+      "longitude" : 12.51133
+    }
+  },
+  "temperature" : {
+    "celsius" : 18.8,
+    "fahrenheit" : 65.84
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 17.2,
+    "relativeHumidity" : 53.0,
+    "windSpeedKmh" : 9.4,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 7.4,
+      "maxCelsius" : 23.1,
+      "minFahrenheit" : 45.32,
+      "maxFahrenheit" : 73.58
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 8.3,
+      "maxCelsius" : 21.9,
+      "minFahrenheit" : 46.94,
+      "maxFahrenheit" : 71.42
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 8.4,
+      "maxCelsius" : 23.6,
+      "minFahrenheit" : 47.120000000000005,
+      "maxFahrenheit" : 74.48
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 8.3,
+      "maxCelsius" : 23.3,
+      "minFahrenheit" : 46.94,
+      "maxFahrenheit" : 73.94
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 8.6,
+      "maxCelsius" : 21.5,
+      "minFahrenheit" : 47.48,
+      "maxFahrenheit" : 70.7
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 9.3,
+      "maxCelsius" : 21.0,
+      "minFahrenheit" : 48.74,
+      "maxFahrenheit" : 69.8
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 9.5,
+      "maxCelsius" : 21.6,
+      "minFahrenheit" : 49.1,
+      "maxFahrenheit" : 70.88
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T16:48:03.609832Z"
+}, {
+  "cityQuery" : "Cislago",
+  "location" : {
+    "city" : "Cislago",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 45.65928,
+      "longitude" : 8.97272
+    }
+  },
+  "temperature" : {
+    "celsius" : 23.6,
+    "fahrenheit" : 74.48
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 21.8,
+    "relativeHumidity" : 37.0,
+    "windSpeedKmh" : 8.7,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 9.0,
+      "maxCelsius" : 24.5,
+      "minFahrenheit" : 48.2,
+      "maxFahrenheit" : 76.1
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 10.9,
+      "maxCelsius" : 24.1,
+      "minFahrenheit" : 51.620000000000005,
+      "maxFahrenheit" : 75.38
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 9.9,
+      "maxCelsius" : 23.8,
+      "minFahrenheit" : 49.82,
+      "maxFahrenheit" : 74.84
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 11.2,
+      "maxCelsius" : 21.4,
+      "minFahrenheit" : 52.16,
+      "maxFahrenheit" : 70.52
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 9.7,
+      "maxCelsius" : 25.0,
+      "minFahrenheit" : 49.46,
+      "maxFahrenheit" : 77.0
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 12.1,
+      "maxCelsius" : 18.3,
+      "minFahrenheit" : 53.78,
+      "maxFahrenheit" : 64.94
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 8.9,
+      "maxCelsius" : 13.2,
+      "minFahrenheit" : 48.02,
+      "maxFahrenheit" : 55.76
+    },
+    "weatherCode" : 61,
+    "weatherDescription" : "Slight rain"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T16:48:16.574672Z"
+}, {
+  "cityQuery" : "Rome",
+  "location" : {
+    "city" : "Rome",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 41.89193,
+      "longitude" : 12.51133
+    }
+  },
+  "temperature" : {
+    "celsius" : 18.8,
+    "fahrenheit" : 65.84
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 17.2,
+    "relativeHumidity" : 53.0,
+    "windSpeedKmh" : 9.4,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 7.4,
+      "maxCelsius" : 23.1,
+      "minFahrenheit" : 45.32,
+      "maxFahrenheit" : 73.58
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 8.3,
+      "maxCelsius" : 21.9,
+      "minFahrenheit" : 46.94,
+      "maxFahrenheit" : 71.42
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 8.4,
+      "maxCelsius" : 23.6,
+      "minFahrenheit" : 47.120000000000005,
+      "maxFahrenheit" : 74.48
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 8.3,
+      "maxCelsius" : 23.3,
+      "minFahrenheit" : 46.94,
+      "maxFahrenheit" : 73.94
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 8.6,
+      "maxCelsius" : 21.5,
+      "minFahrenheit" : 47.48,
+      "maxFahrenheit" : 70.7
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 9.3,
+      "maxCelsius" : 21.0,
+      "minFahrenheit" : 48.74,
+      "maxFahrenheit" : 69.8
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 9.5,
+      "maxCelsius" : 21.6,
+      "minFahrenheit" : 49.1,
+      "maxFahrenheit" : 70.88
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T16:55:31.061141Z"
+}, {
+  "cityQuery" : "Cislago",
+  "location" : {
+    "city" : "Cislago",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 45.65928,
+      "longitude" : 8.97272
+    }
+  },
+  "temperature" : {
+    "celsius" : 23.6,
+    "fahrenheit" : 74.48
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 21.8,
+    "relativeHumidity" : 37.0,
+    "windSpeedKmh" : 8.7,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 9.0,
+      "maxCelsius" : 24.5,
+      "minFahrenheit" : 48.2,
+      "maxFahrenheit" : 76.1
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 10.9,
+      "maxCelsius" : 24.1,
+      "minFahrenheit" : 51.620000000000005,
+      "maxFahrenheit" : 75.38
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 9.9,
+      "maxCelsius" : 23.8,
+      "minFahrenheit" : 49.82,
+      "maxFahrenheit" : 74.84
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 11.2,
+      "maxCelsius" : 21.4,
+      "minFahrenheit" : 52.16,
+      "maxFahrenheit" : 70.52
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 9.7,
+      "maxCelsius" : 25.0,
+      "minFahrenheit" : 49.46,
+      "maxFahrenheit" : 77.0
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 12.1,
+      "maxCelsius" : 18.3,
+      "minFahrenheit" : 53.78,
+      "maxFahrenheit" : 64.94
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 8.9,
+      "maxCelsius" : 13.2,
+      "minFahrenheit" : 48.02,
+      "maxFahrenheit" : 55.76
+    },
+    "weatherCode" : 61,
+    "weatherDescription" : "Slight rain"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T16:55:42.266067Z"
+}, {
+  "cityQuery" : "Tokyo",
+  "location" : {
+    "city" : "Tokyo",
+    "country" : "Japan",
+    "coordinates" : {
+      "latitude" : 35.6895,
+      "longitude" : 139.69171
+    }
+  },
+  "temperature" : {
+    "celsius" : 15.9,
+    "fahrenheit" : 60.62
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 14.8,
+    "relativeHumidity" : 70.0,
+    "windSpeedKmh" : 8.7,
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 15.6,
+      "maxCelsius" : 21.9,
+      "minFahrenheit" : 60.08,
+      "maxFahrenheit" : 71.42
+    },
+    "weatherCode" : 51,
+    "weatherDescription" : "Light drizzle"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 6.4,
+      "maxCelsius" : 16.3,
+      "minFahrenheit" : 43.519999999999996,
+      "maxFahrenheit" : 61.34
+    },
+    "weatherCode" : 61,
+    "weatherDescription" : "Slight rain"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 8.7,
+      "maxCelsius" : 17.0,
+      "minFahrenheit" : 47.66,
+      "maxFahrenheit" : 62.6
+    },
+    "weatherCode" : 1,
+    "weatherDescription" : "Mainly clear"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 15.6,
+      "maxCelsius" : 18.9,
+      "minFahrenheit" : 60.08,
+      "maxFahrenheit" : 66.02
+    },
+    "weatherCode" : 61,
+    "weatherDescription" : "Slight rain"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 15.6,
+      "maxCelsius" : 20.5,
+      "minFahrenheit" : 60.08,
+      "maxFahrenheit" : 68.9
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 15.8,
+      "maxCelsius" : 27.2,
+      "minFahrenheit" : 60.440000000000005,
+      "maxFahrenheit" : 80.96
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 16.0,
+      "maxCelsius" : 22.1,
+      "minFahrenheit" : 60.8,
+      "maxFahrenheit" : 71.78
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T16:55:58.403587Z"
+}, {
+  "cityQuery" : "Sarajevo",
+  "location" : {
+    "city" : "Sarajevo",
+    "country" : "Bosnia and Herzegovina",
+    "coordinates" : {
+      "latitude" : 43.84864,
+      "longitude" : 18.35644
+    }
+  },
+  "temperature" : {
+    "celsius" : 19.9,
+    "fahrenheit" : 67.82
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 17.7,
+    "relativeHumidity" : 29.0,
+    "windSpeedKmh" : 1.8,
+    "weatherCode" : 1,
+    "weatherDescription" : "Mainly clear"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 4.8,
+      "maxCelsius" : 22.0,
+      "minFahrenheit" : 40.64,
+      "maxFahrenheit" : 71.6
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 6.6,
+      "maxCelsius" : 20.4,
+      "minFahrenheit" : 43.879999999999995,
+      "maxFahrenheit" : 68.72
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 1.9,
+      "maxCelsius" : 13.3,
+      "minFahrenheit" : 35.42,
+      "maxFahrenheit" : 55.94
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 1.7,
+      "maxCelsius" : 12.1,
+      "minFahrenheit" : 35.06,
+      "maxFahrenheit" : 53.78
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 1.9,
+      "maxCelsius" : 13.1,
+      "minFahrenheit" : 35.42,
+      "maxFahrenheit" : 55.58
+    },
+    "weatherCode" : 61,
+    "weatherDescription" : "Slight rain"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 2.7,
+      "maxCelsius" : 13.3,
+      "minFahrenheit" : 36.86,
+      "maxFahrenheit" : 55.94
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 1.3,
+      "maxCelsius" : 21.0,
+      "minFahrenheit" : 34.34,
+      "maxFahrenheit" : 69.8
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T16:56:15.756368Z"
+}, {
+  "cityQuery" : "Cislago",
+  "location" : {
+    "city" : "Cislago",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 45.65928,
+      "longitude" : 8.97272
+    }
+  },
+  "temperature" : {
+    "celsius" : 22.1,
+    "fahrenheit" : 71.78
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 20.7,
+    "relativeHumidity" : 42.0,
+    "windSpeedKmh" : 6.9,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 9.0,
+      "maxCelsius" : 24.5,
+      "minFahrenheit" : 48.2,
+      "maxFahrenheit" : 76.1
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 10.9,
+      "maxCelsius" : 24.1,
+      "minFahrenheit" : 51.620000000000005,
+      "maxFahrenheit" : 75.38
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 9.9,
+      "maxCelsius" : 23.8,
+      "minFahrenheit" : 49.82,
+      "maxFahrenheit" : 74.84
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 11.2,
+      "maxCelsius" : 21.4,
+      "minFahrenheit" : 52.16,
+      "maxFahrenheit" : 70.52
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 9.7,
+      "maxCelsius" : 25.0,
+      "minFahrenheit" : 49.46,
+      "maxFahrenheit" : 77.0
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 12.1,
+      "maxCelsius" : 18.3,
+      "minFahrenheit" : 53.78,
+      "maxFahrenheit" : 64.94
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 8.9,
+      "maxCelsius" : 13.2,
+      "minFahrenheit" : 48.02,
+      "maxFahrenheit" : 55.76
+    },
+    "weatherCode" : 61,
+    "weatherDescription" : "Slight rain"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T17:40:34.815937Z"
+}, {
+  "cityQuery" : "Milano",
+  "location" : {
+    "city" : "Milano",
+    "country" : "United States",
+    "coordinates" : {
+      "latitude" : 30.71047,
+      "longitude" : -96.86331
+    }
+  },
+  "temperature" : {
+    "celsius" : 18.8,
+    "fahrenheit" : 65.84
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 16.8,
+    "relativeHumidity" : 41.0,
+    "windSpeedKmh" : 19.8,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 8.6,
+      "maxCelsius" : 21.6,
+      "minFahrenheit" : 47.48,
+      "maxFahrenheit" : 70.88
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 9.7,
+      "maxCelsius" : 23.5,
+      "minFahrenheit" : 49.46,
+      "maxFahrenheit" : 74.3
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 11.4,
+      "maxCelsius" : 24.5,
+      "minFahrenheit" : 52.52,
+      "maxFahrenheit" : 76.1
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 16.0,
+      "maxCelsius" : 25.8,
+      "minFahrenheit" : 60.8,
+      "maxFahrenheit" : 78.44
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 16.9,
+      "maxCelsius" : 26.3,
+      "minFahrenheit" : 62.42,
+      "maxFahrenheit" : 79.34
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 18.2,
+      "maxCelsius" : 26.3,
+      "minFahrenheit" : 64.75999999999999,
+      "maxFahrenheit" : 79.34
+    },
+    "weatherCode" : 53,
+    "weatherDescription" : "Moderate drizzle"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 19.8,
+      "maxCelsius" : 27.7,
+      "minFahrenheit" : 67.64,
+      "maxFahrenheit" : 81.86
+    },
+    "weatherCode" : 51,
+    "weatherDescription" : "Light drizzle"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T17:40:41.237316Z"
+}, {
+  "cityQuery" : "Milan",
+  "location" : {
+    "city" : "Milan",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 45.46427,
+      "longitude" : 9.18951
+    }
+  },
+  "temperature" : {
+    "celsius" : 22.6,
+    "fahrenheit" : 72.68
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 21.1,
+    "relativeHumidity" : 46.0,
+    "windSpeedKmh" : 10.9,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 11.0,
+      "maxCelsius" : 25.1,
+      "minFahrenheit" : 51.8,
+      "maxFahrenheit" : 77.18
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 11.6,
+      "maxCelsius" : 24.7,
+      "minFahrenheit" : 52.879999999999995,
+      "maxFahrenheit" : 76.46
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 11.6,
+      "maxCelsius" : 24.2,
+      "minFahrenheit" : 52.879999999999995,
+      "maxFahrenheit" : 75.56
+    },
+    "weatherCode" : 1,
+    "weatherDescription" : "Mainly clear"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 10.9,
+      "maxCelsius" : 21.6,
+      "minFahrenheit" : 51.620000000000005,
+      "maxFahrenheit" : 70.88
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 9.9,
+      "maxCelsius" : 25.7,
+      "minFahrenheit" : 49.82,
+      "maxFahrenheit" : 78.25999999999999
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 12.3,
+      "maxCelsius" : 19.0,
+      "minFahrenheit" : 54.14,
+      "maxFahrenheit" : 66.2
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 9.6,
+      "maxCelsius" : 15.3,
+      "minFahrenheit" : 49.28,
+      "maxFahrenheit" : 59.540000000000006
+    },
+    "weatherCode" : 63,
+    "weatherDescription" : "Moderate rain"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T17:40:44.373111Z"
+}, {
+  "cityQuery" : "Florence",
+  "location" : {
+    "city" : "Florence",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 43.77925,
+      "longitude" : 11.24626
+    }
+  },
+  "temperature" : {
+    "celsius" : 17.4,
+    "fahrenheit" : 63.32
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 16.3,
+    "relativeHumidity" : 60.0,
+    "windSpeedKmh" : 6.9,
+    "weatherCode" : 1,
+    "weatherDescription" : "Mainly clear"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 8.4,
+      "maxCelsius" : 21.2,
+      "minFahrenheit" : 47.120000000000005,
+      "maxFahrenheit" : 70.16
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 7.8,
+      "maxCelsius" : 22.4,
+      "minFahrenheit" : 46.04,
+      "maxFahrenheit" : 72.32
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 5.6,
+      "maxCelsius" : 23.2,
+      "minFahrenheit" : 42.08,
+      "maxFahrenheit" : 73.75999999999999
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 6.6,
+      "maxCelsius" : 23.4,
+      "minFahrenheit" : 43.879999999999995,
+      "maxFahrenheit" : 74.12
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 10.7,
+      "maxCelsius" : 21.8,
+      "minFahrenheit" : 51.26,
+      "maxFahrenheit" : 71.24000000000001
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 9.5,
+      "maxCelsius" : 22.7,
+      "minFahrenheit" : 49.1,
+      "maxFahrenheit" : 72.86
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 10.1,
+      "maxCelsius" : 24.2,
+      "minFahrenheit" : 50.18,
+      "maxFahrenheit" : 75.56
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T17:40:55.100398Z"
+}, {
+  "cityQuery" : "Florence",
+  "location" : {
+    "city" : "Florence",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 43.77925,
+      "longitude" : 11.24626
+    }
+  },
+  "temperature" : {
+    "celsius" : 17.4,
+    "fahrenheit" : 63.32
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 16.3,
+    "relativeHumidity" : 60.0,
+    "windSpeedKmh" : 6.9,
+    "weatherCode" : 1,
+    "weatherDescription" : "Mainly clear"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 8.4,
+      "maxCelsius" : 21.2,
+      "minFahrenheit" : 47.120000000000005,
+      "maxFahrenheit" : 70.16
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 7.8,
+      "maxCelsius" : 22.4,
+      "minFahrenheit" : 46.04,
+      "maxFahrenheit" : 72.32
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 5.6,
+      "maxCelsius" : 23.2,
+      "minFahrenheit" : 42.08,
+      "maxFahrenheit" : 73.75999999999999
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 6.6,
+      "maxCelsius" : 23.4,
+      "minFahrenheit" : 43.879999999999995,
+      "maxFahrenheit" : 74.12
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 10.7,
+      "maxCelsius" : 21.8,
+      "minFahrenheit" : 51.26,
+      "maxFahrenheit" : 71.24000000000001
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 9.5,
+      "maxCelsius" : 22.7,
+      "minFahrenheit" : 49.1,
+      "maxFahrenheit" : 72.86
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 10.1,
+      "maxCelsius" : 24.2,
+      "minFahrenheit" : 50.18,
+      "maxFahrenheit" : 75.56
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T17:44:20.658082Z"
+}, {
+  "cityQuery" : "Rome",
+  "location" : {
+    "city" : "Rome",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 41.89193,
+      "longitude" : 12.51133
+    }
+  },
+  "temperature" : {
+    "celsius" : 17.4,
+    "fahrenheit" : 63.32
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 16.1,
+    "relativeHumidity" : 59.0,
+    "windSpeedKmh" : 7.7,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 7.4,
+      "maxCelsius" : 23.1,
+      "minFahrenheit" : 45.32,
+      "maxFahrenheit" : 73.58
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 8.3,
+      "maxCelsius" : 21.9,
+      "minFahrenheit" : 46.94,
+      "maxFahrenheit" : 71.42
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 8.4,
+      "maxCelsius" : 23.6,
+      "minFahrenheit" : 47.120000000000005,
+      "maxFahrenheit" : 74.48
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 8.3,
+      "maxCelsius" : 23.3,
+      "minFahrenheit" : 46.94,
+      "maxFahrenheit" : 73.94
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 8.6,
+      "maxCelsius" : 21.5,
+      "minFahrenheit" : 47.48,
+      "maxFahrenheit" : 70.7
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 9.3,
+      "maxCelsius" : 21.0,
+      "minFahrenheit" : 48.74,
+      "maxFahrenheit" : 69.8
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 9.5,
+      "maxCelsius" : 21.6,
+      "minFahrenheit" : 49.1,
+      "maxFahrenheit" : 70.88
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T17:44:27.682089Z"
+}, {
+  "cityQuery" : "Milan",
+  "location" : {
+    "city" : "Milan",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 45.46427,
+      "longitude" : 9.18951
+    }
+  },
+  "temperature" : {
+    "celsius" : 22.6,
+    "fahrenheit" : 72.68
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 21.1,
+    "relativeHumidity" : 46.0,
+    "windSpeedKmh" : 10.9,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 11.0,
+      "maxCelsius" : 25.1,
+      "minFahrenheit" : 51.8,
+      "maxFahrenheit" : 77.18
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 11.6,
+      "maxCelsius" : 24.7,
+      "minFahrenheit" : 52.879999999999995,
+      "maxFahrenheit" : 76.46
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 11.6,
+      "maxCelsius" : 24.2,
+      "minFahrenheit" : 52.879999999999995,
+      "maxFahrenheit" : 75.56
+    },
+    "weatherCode" : 1,
+    "weatherDescription" : "Mainly clear"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 10.9,
+      "maxCelsius" : 21.6,
+      "minFahrenheit" : 51.620000000000005,
+      "maxFahrenheit" : 70.88
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 9.9,
+      "maxCelsius" : 25.7,
+      "minFahrenheit" : 49.82,
+      "maxFahrenheit" : 78.25999999999999
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 12.3,
+      "maxCelsius" : 19.0,
+      "minFahrenheit" : 54.14,
+      "maxFahrenheit" : 66.2
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 9.6,
+      "maxCelsius" : 15.3,
+      "minFahrenheit" : 49.28,
+      "maxFahrenheit" : 59.540000000000006
+    },
+    "weatherCode" : 63,
+    "weatherDescription" : "Moderate rain"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T17:44:29.850962Z"
+}, {
+  "cityQuery" : "Florence",
+  "location" : {
+    "city" : "Florence",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 43.77925,
+      "longitude" : 11.24626
+    }
+  },
+  "temperature" : {
+    "celsius" : 16.8,
+    "fahrenheit" : 62.24
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 16.0,
+    "relativeHumidity" : 63.0,
+    "windSpeedKmh" : 5.2,
+    "weatherCode" : 1,
+    "weatherDescription" : "Mainly clear"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 8.4,
+      "maxCelsius" : 21.2,
+      "minFahrenheit" : 47.120000000000005,
+      "maxFahrenheit" : 70.16
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 7.8,
+      "maxCelsius" : 22.4,
+      "minFahrenheit" : 46.04,
+      "maxFahrenheit" : 72.32
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 5.6,
+      "maxCelsius" : 23.2,
+      "minFahrenheit" : 42.08,
+      "maxFahrenheit" : 73.75999999999999
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 6.6,
+      "maxCelsius" : 23.4,
+      "minFahrenheit" : 43.879999999999995,
+      "maxFahrenheit" : 74.12
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 10.7,
+      "maxCelsius" : 21.8,
+      "minFahrenheit" : 51.26,
+      "maxFahrenheit" : 71.24000000000001
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 9.5,
+      "maxCelsius" : 22.7,
+      "minFahrenheit" : 49.1,
+      "maxFahrenheit" : 72.86
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 10.1,
+      "maxCelsius" : 24.2,
+      "minFahrenheit" : 50.18,
+      "maxFahrenheit" : 75.56
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T17:45:35.439024Z"
+}, {
+  "cityQuery" : "Florence",
+  "location" : {
+    "city" : "Florence",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 43.77925,
+      "longitude" : 11.24626
+    }
+  },
+  "temperature" : {
+    "celsius" : 16.8,
+    "fahrenheit" : 62.24
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 16.0,
+    "relativeHumidity" : 63.0,
+    "windSpeedKmh" : 5.2,
+    "weatherCode" : 1,
+    "weatherDescription" : "Mainly clear"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 8.4,
+      "maxCelsius" : 21.2,
+      "minFahrenheit" : 47.120000000000005,
+      "maxFahrenheit" : 70.16
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 7.8,
+      "maxCelsius" : 22.4,
+      "minFahrenheit" : 46.04,
+      "maxFahrenheit" : 72.32
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 5.6,
+      "maxCelsius" : 23.2,
+      "minFahrenheit" : 42.08,
+      "maxFahrenheit" : 73.75999999999999
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 6.6,
+      "maxCelsius" : 23.4,
+      "minFahrenheit" : 43.879999999999995,
+      "maxFahrenheit" : 74.12
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 10.7,
+      "maxCelsius" : 21.8,
+      "minFahrenheit" : 51.26,
+      "maxFahrenheit" : 71.24000000000001
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 9.5,
+      "maxCelsius" : 22.7,
+      "minFahrenheit" : 49.1,
+      "maxFahrenheit" : 72.86
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 10.1,
+      "maxCelsius" : 24.2,
+      "minFahrenheit" : 50.18,
+      "maxFahrenheit" : 75.56
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T17:47:53.062218Z"
+}, {
+  "cityQuery" : "Rome",
+  "location" : {
+    "city" : "Rome",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 41.89193,
+      "longitude" : 12.51133
+    }
+  },
+  "temperature" : {
+    "celsius" : 16.9,
+    "fahrenheit" : 62.42
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 15.6,
+    "relativeHumidity" : 59.0,
+    "windSpeedKmh" : 6.9,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 7.4,
+      "maxCelsius" : 23.1,
+      "minFahrenheit" : 45.32,
+      "maxFahrenheit" : 73.58
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 8.3,
+      "maxCelsius" : 21.9,
+      "minFahrenheit" : 46.94,
+      "maxFahrenheit" : 71.42
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 8.4,
+      "maxCelsius" : 23.6,
+      "minFahrenheit" : 47.120000000000005,
+      "maxFahrenheit" : 74.48
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 8.3,
+      "maxCelsius" : 23.3,
+      "minFahrenheit" : 46.94,
+      "maxFahrenheit" : 73.94
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 8.6,
+      "maxCelsius" : 21.5,
+      "minFahrenheit" : 47.48,
+      "maxFahrenheit" : 70.7
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 9.3,
+      "maxCelsius" : 21.0,
+      "minFahrenheit" : 48.74,
+      "maxFahrenheit" : 69.8
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 9.5,
+      "maxCelsius" : 21.6,
+      "minFahrenheit" : 49.1,
+      "maxFahrenheit" : 70.88
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T17:48:02.798779Z"
+}, {
+  "cityQuery" : "Tokyo",
+  "location" : {
+    "city" : "Tokyo",
+    "country" : "Japan",
+    "coordinates" : {
+      "latitude" : 35.6895,
+      "longitude" : 139.69171
+    }
+  },
+  "temperature" : {
+    "celsius" : 15.0,
+    "fahrenheit" : 59.0
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 14.0,
+    "relativeHumidity" : 75.0,
+    "windSpeedKmh" : 7.6,
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 14.0,
+      "maxCelsius" : 21.9,
+      "minFahrenheit" : 57.2,
+      "maxFahrenheit" : 71.42
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 6.4,
+      "maxCelsius" : 17.7,
+      "minFahrenheit" : 43.519999999999996,
+      "maxFahrenheit" : 63.86
+    },
+    "weatherCode" : 51,
+    "weatherDescription" : "Light drizzle"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 8.3,
+      "maxCelsius" : 16.9,
+      "minFahrenheit" : 46.94,
+      "maxFahrenheit" : 62.42
+    },
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 14.6,
+      "maxCelsius" : 18.8,
+      "minFahrenheit" : 58.28,
+      "maxFahrenheit" : 65.84
+    },
+    "weatherCode" : 53,
+    "weatherDescription" : "Moderate drizzle"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 15.6,
+      "maxCelsius" : 20.5,
+      "minFahrenheit" : 60.08,
+      "maxFahrenheit" : 68.9
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 15.8,
+      "maxCelsius" : 27.2,
+      "minFahrenheit" : 60.440000000000005,
+      "maxFahrenheit" : 80.96
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 16.0,
+      "maxCelsius" : 22.1,
+      "minFahrenheit" : 60.8,
+      "maxFahrenheit" : 71.78
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T17:48:11.742521Z"
+}, {
+  "cityQuery" : "Rome",
+  "location" : {
+    "city" : "Rome",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 41.89193,
+      "longitude" : 12.51133
+    }
+  },
+  "temperature" : {
+    "celsius" : 16.5,
+    "fahrenheit" : 61.7
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 15.0,
+    "relativeHumidity" : 57.0,
+    "windSpeedKmh" : 6.9,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 7.4,
+      "maxCelsius" : 23.1,
+      "minFahrenheit" : 45.32,
+      "maxFahrenheit" : 73.58
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 8.0,
+      "maxCelsius" : 21.6,
+      "minFahrenheit" : 46.4,
+      "maxFahrenheit" : 70.88
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 8.4,
+      "maxCelsius" : 23.6,
+      "minFahrenheit" : 47.120000000000005,
+      "maxFahrenheit" : 74.48
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 8.3,
+      "maxCelsius" : 23.3,
+      "minFahrenheit" : 46.94,
+      "maxFahrenheit" : 73.94
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 8.6,
+      "maxCelsius" : 21.5,
+      "minFahrenheit" : 47.48,
+      "maxFahrenheit" : 70.7
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 9.3,
+      "maxCelsius" : 21.0,
+      "minFahrenheit" : 48.74,
+      "maxFahrenheit" : 69.8
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 9.5,
+      "maxCelsius" : 21.6,
+      "minFahrenheit" : 49.1,
+      "maxFahrenheit" : 70.88
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T18:01:29.094766Z"
+}, {
+  "cityQuery" : "Sciacca",
+  "location" : {
+    "city" : "Sciacca",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 37.50693,
+      "longitude" : 13.08399
+    }
+  },
+  "temperature" : {
+    "celsius" : 16.1,
+    "fahrenheit" : 60.980000000000004
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 17.0,
+    "relativeHumidity" : 91.0,
+    "windSpeedKmh" : 4.7,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 10.6,
+      "maxCelsius" : 17.4,
+      "minFahrenheit" : 51.08,
+      "maxFahrenheit" : 63.32
+    },
+    "weatherCode" : 1,
+    "weatherDescription" : "Mainly clear"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 11.8,
+      "maxCelsius" : 19.7,
+      "minFahrenheit" : 53.24,
+      "maxFahrenheit" : 67.46
+    },
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 12.6,
+      "maxCelsius" : 19.8,
+      "minFahrenheit" : 54.68,
+      "maxFahrenheit" : 67.64
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 12.7,
+      "maxCelsius" : 22.3,
+      "minFahrenheit" : 54.86,
+      "maxFahrenheit" : 72.14
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 13.8,
+      "maxCelsius" : 20.0,
+      "minFahrenheit" : 56.84,
+      "maxFahrenheit" : 68.0
+    },
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 13.3,
+      "maxCelsius" : 23.0,
+      "minFahrenheit" : 55.94,
+      "maxFahrenheit" : 73.4
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 15.9,
+      "maxCelsius" : 22.7,
+      "minFahrenheit" : 60.62,
+      "maxFahrenheit" : 72.86
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T18:01:44.795684Z"
+}, {
+  "cityQuery" : "Paris",
+  "location" : {
+    "city" : "Paris",
+    "country" : "France",
+    "coordinates" : {
+      "latitude" : 48.85341,
+      "longitude" : 2.3488
+    }
+  },
+  "temperature" : {
+    "celsius" : 16.9,
+    "fahrenheit" : 62.42
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 14.3,
+    "relativeHumidity" : 47.0,
+    "windSpeedKmh" : 9.7,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 5.9,
+      "maxCelsius" : 18.6,
+      "minFahrenheit" : 42.620000000000005,
+      "maxFahrenheit" : 65.48
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 9.1,
+      "maxCelsius" : 23.9,
+      "minFahrenheit" : 48.379999999999995,
+      "maxFahrenheit" : 75.02
+    },
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 10.7,
+      "maxCelsius" : 23.9,
+      "minFahrenheit" : 51.26,
+      "maxFahrenheit" : 75.02
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 8.8,
+      "maxCelsius" : 25.3,
+      "minFahrenheit" : 47.84,
+      "maxFahrenheit" : 77.54
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 5.0,
+      "maxCelsius" : 13.9,
+      "minFahrenheit" : 41.0,
+      "maxFahrenheit" : 57.02
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 6.6,
+      "maxCelsius" : 15.0,
+      "minFahrenheit" : 43.879999999999995,
+      "maxFahrenheit" : 59.0
+    },
+    "weatherCode" : 61,
+    "weatherDescription" : "Slight rain"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 3.6,
+      "maxCelsius" : 14.1,
+      "minFahrenheit" : 38.48,
+      "maxFahrenheit" : 57.379999999999995
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T18:22:02.705599Z"
+}, {
+  "cityQuery" : "Tokyo",
+  "location" : {
+    "city" : "Tokyo",
+    "country" : "Japan",
+    "coordinates" : {
+      "latitude" : 35.6895,
+      "longitude" : 139.69171
+    }
+  },
+  "temperature" : {
+    "celsius" : 15.0,
+    "fahrenheit" : 59.0
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 14.1,
+    "relativeHumidity" : 76.0,
+    "windSpeedKmh" : 7.6,
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 14.0,
+      "maxCelsius" : 21.9,
+      "minFahrenheit" : 57.2,
+      "maxFahrenheit" : 71.42
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 6.4,
+      "maxCelsius" : 17.7,
+      "minFahrenheit" : 43.519999999999996,
+      "maxFahrenheit" : 63.86
+    },
+    "weatherCode" : 51,
+    "weatherDescription" : "Light drizzle"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 8.3,
+      "maxCelsius" : 16.9,
+      "minFahrenheit" : 46.94,
+      "maxFahrenheit" : 62.42
+    },
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 14.6,
+      "maxCelsius" : 18.8,
+      "minFahrenheit" : 58.28,
+      "maxFahrenheit" : 65.84
+    },
+    "weatherCode" : 53,
+    "weatherDescription" : "Moderate drizzle"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 15.6,
+      "maxCelsius" : 20.5,
+      "minFahrenheit" : 60.08,
+      "maxFahrenheit" : 68.9
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 15.8,
+      "maxCelsius" : 27.2,
+      "minFahrenheit" : 60.440000000000005,
+      "maxFahrenheit" : 80.96
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 16.0,
+      "maxCelsius" : 22.1,
+      "minFahrenheit" : 60.8,
+      "maxFahrenheit" : 71.78
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T18:22:10.239919Z"
+}, {
+  "cityQuery" : "New York",
+  "location" : {
+    "city" : "New York",
+    "country" : "United States",
+    "coordinates" : {
+      "latitude" : 40.71427,
+      "longitude" : -74.00597
+    }
+  },
+  "temperature" : {
+    "celsius" : 12.1,
+    "fahrenheit" : 53.78
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 7.3,
+    "relativeHumidity" : 30.0,
+    "windSpeedKmh" : 23.6,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 3.8,
+      "maxCelsius" : 12.4,
+      "minFahrenheit" : 38.839999999999996,
+      "maxFahrenheit" : 54.32
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 3.2,
+      "maxCelsius" : 9.7,
+      "minFahrenheit" : 37.76,
+      "maxFahrenheit" : 49.46
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : -1.3,
+      "maxCelsius" : 7.2,
+      "minFahrenheit" : 29.66,
+      "maxFahrenheit" : 44.96
+    },
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 4.3,
+      "maxCelsius" : 8.4,
+      "minFahrenheit" : 39.74,
+      "maxFahrenheit" : 47.120000000000005
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 6.2,
+      "maxCelsius" : 11.6,
+      "minFahrenheit" : 43.16,
+      "maxFahrenheit" : 52.879999999999995
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 10.6,
+      "maxCelsius" : 18.0,
+      "minFahrenheit" : 51.08,
+      "maxFahrenheit" : 64.4
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 9.6,
+      "maxCelsius" : 15.6,
+      "minFahrenheit" : 49.28,
+      "maxFahrenheit" : 60.08
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T18:22:21.308811Z"
+}, {
+  "cityQuery" : "Seoul",
+  "location" : {
+    "city" : "Seoul",
+    "country" : "South Korea",
+    "coordinates" : {
+      "latitude" : 37.566,
+      "longitude" : 126.9784
+    }
+  },
+  "temperature" : {
+    "celsius" : 2.9,
+    "fahrenheit" : 37.22
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : -0.4,
+    "relativeHumidity" : 63.0,
+    "windSpeedKmh" : 4.8,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 1.7,
+      "maxCelsius" : 13.7,
+      "minFahrenheit" : 35.06,
+      "maxFahrenheit" : 56.66
+    },
+    "weatherCode" : 55,
+    "weatherDescription" : "Dense drizzle"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 1.9,
+      "maxCelsius" : 11.6,
+      "minFahrenheit" : 35.42,
+      "maxFahrenheit" : 52.879999999999995
+    },
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 4.9,
+      "maxCelsius" : 14.0,
+      "minFahrenheit" : 40.82,
+      "maxFahrenheit" : 57.2
+    },
+    "weatherCode" : 51,
+    "weatherDescription" : "Light drizzle"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 5.6,
+      "maxCelsius" : 11.6,
+      "minFahrenheit" : 42.08,
+      "maxFahrenheit" : 52.879999999999995
+    },
+    "weatherCode" : 63,
+    "weatherDescription" : "Moderate rain"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 8.1,
+      "maxCelsius" : 13.5,
+      "minFahrenheit" : 46.58,
+      "maxFahrenheit" : 56.3
+    },
+    "weatherCode" : 45,
+    "weatherDescription" : "Fog"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 5.5,
+      "maxCelsius" : 18.5,
+      "minFahrenheit" : 41.9,
+      "maxFahrenheit" : 65.3
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 10.9,
+      "maxCelsius" : 25.9,
+      "minFahrenheit" : 51.620000000000005,
+      "maxFahrenheit" : 78.62
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T18:22:32.211825Z"
+}, {
+  "cityQuery" : "Padova",
+  "location" : {
+    "city" : "Padua",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 45.40797,
+      "longitude" : 11.88586
+    }
+  },
+  "temperature" : {
+    "celsius" : 18.1,
+    "fahrenheit" : 64.58
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 17.1,
+    "relativeHumidity" : 58.0,
+    "windSpeedKmh" : 6.6,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 9.4,
+      "maxCelsius" : 23.3,
+      "minFahrenheit" : 48.92,
+      "maxFahrenheit" : 73.94
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 10.7,
+      "maxCelsius" : 24.6,
+      "minFahrenheit" : 51.26,
+      "maxFahrenheit" : 76.28
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 10.0,
+      "maxCelsius" : 20.3,
+      "minFahrenheit" : 50.0,
+      "maxFahrenheit" : 68.54
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 7.5,
+      "maxCelsius" : 18.7,
+      "minFahrenheit" : 45.5,
+      "maxFahrenheit" : 65.66
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 7.5,
+      "maxCelsius" : 18.5,
+      "minFahrenheit" : 45.5,
+      "maxFahrenheit" : 65.3
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 8.3,
+      "maxCelsius" : 18.0,
+      "minFahrenheit" : 46.94,
+      "maxFahrenheit" : 64.4
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 8.1,
+      "maxCelsius" : 17.0,
+      "minFahrenheit" : 46.58,
+      "maxFahrenheit" : 62.6
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T18:23:14.129085Z"
+}, {
+  "cityQuery" : "Padua",
+  "location" : {
+    "city" : "Padua",
+    "country" : "Italy",
+    "coordinates" : {
+      "latitude" : 45.40797,
+      "longitude" : 11.88586
+    }
+  },
+  "temperature" : {
+    "celsius" : 18.1,
+    "fahrenheit" : 64.58
+  },
+  "details" : {
+    "apparentTemperatureCelsius" : 17.1,
+    "relativeHumidity" : 58.0,
+    "windSpeedKmh" : 6.6,
+    "weatherCode" : 0,
+    "weatherDescription" : "Clear sky"
+  },
+  "weeklyForecast" : [ {
+    "date" : "2026-04-06",
+    "temperature" : {
+      "minCelsius" : 9.4,
+      "maxCelsius" : 23.3,
+      "minFahrenheit" : 48.92,
+      "maxFahrenheit" : 73.94
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-07",
+    "temperature" : {
+      "minCelsius" : 10.7,
+      "maxCelsius" : 24.6,
+      "minFahrenheit" : 51.26,
+      "maxFahrenheit" : 76.28
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-08",
+    "temperature" : {
+      "minCelsius" : 10.0,
+      "maxCelsius" : 20.3,
+      "minFahrenheit" : 50.0,
+      "maxFahrenheit" : 68.54
+    },
+    "weatherCode" : 2,
+    "weatherDescription" : "Partly cloudy"
+  }, {
+    "date" : "2026-04-09",
+    "temperature" : {
+      "minCelsius" : 7.5,
+      "maxCelsius" : 18.7,
+      "minFahrenheit" : 45.5,
+      "maxFahrenheit" : 65.66
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-10",
+    "temperature" : {
+      "minCelsius" : 7.5,
+      "maxCelsius" : 18.5,
+      "minFahrenheit" : 45.5,
+      "maxFahrenheit" : 65.3
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-11",
+    "temperature" : {
+      "minCelsius" : 8.3,
+      "maxCelsius" : 18.0,
+      "minFahrenheit" : 46.94,
+      "maxFahrenheit" : 64.4
+    },
+    "weatherCode" : 3,
+    "weatherDescription" : "Overcast"
+  }, {
+    "date" : "2026-04-12",
+    "temperature" : {
+      "minCelsius" : 8.1,
+      "maxCelsius" : 17.0,
+      "minFahrenheit" : 46.58,
+      "maxFahrenheit" : 62.6
+    },
+    "weatherCode" : 80,
+    "weatherDescription" : "Slight rain showers"
+  } ],
+  "source" : "Open-Meteo",
+  "retrievedAt" : "2026-04-06T20:25:55.498633+02:00"
+} ]

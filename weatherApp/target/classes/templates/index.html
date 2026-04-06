@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<main class="page-shell">
+    <section class="dashboard-shell">
+        <header class="dashboard-header">
+            <div>
+                <p class="kicker">Weather Console</p>
+                <h1>Weather overview</h1>
+                <p class="intro">Search up to five cities and keep a clean summary of current conditions plus the next 6 days.</p>
+            </div>
+
+            <form id="weather-form" class="weather-form">
+                <div class="form-heading">
+                    <label for="city-1" class="label">Cities</label>
+                    <button id="add-city-button" class="secondary-button" type="button" aria-label="Add another city">+</button>
+                </div>
+                <div id="city-inputs" class="city-inputs">
+                    <div class="city-input-row" data-input-id="1">
+                        <input id="city-1" name="city" type="text" placeholder="Rome" autocomplete="off" required>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <p class="form-hint">Maximum 5 cities per search.</p>
+                    <button type="submit">Search</button>
+                </div>
+            </form>
+        </header>
+
+        <section id="result-panel" class="hidden" aria-live="polite">
+            <div id="results-grid" class="results-grid"></div>
+        </section>
+
+        <div id="error-popup" class="error-popup hidden" role="alert" aria-live="assertive">
+            <div class="error-popup-content">
+                <p id="error-message" class="error-message"></p>
+                <button id="close-error-button" class="close-error-button" type="button" aria-label="Close error popup">x</button>
+            </div>
+        </div>
+    </section>
+</main>
+<script src="/js/app.js"></script>
+</body>
+</html>
